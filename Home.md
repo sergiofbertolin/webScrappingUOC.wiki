@@ -35,4 +35,4 @@ euribordiario.csv
 
 pdf/Práctica 1.pdf
 
-la imagen que describe el dataset (TO DO)
+euribor.png
