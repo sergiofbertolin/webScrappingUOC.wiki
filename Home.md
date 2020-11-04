@@ -25,14 +25,14 @@ Enrique Javier Andrés Orera
 
 ### Ficheros del código fuente
 
-nombre del fichero .py
+euribordiario.py
 
 ### Fichero CSV
 
-nombre del fichero csv
+euribordiario.csv
 
 ### Otros ficheros
 
-pdf/Práctica 1.pdf: contiene el documento de respuestas (TO DO)
+pdf/Práctica 1.pdf
 
 la imagen que describe el dataset (TO DO)
