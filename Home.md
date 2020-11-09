@@ -4,7 +4,7 @@
 
 ## Descripción
 
-## Contexto, justificación y finalidad
+### Contexto, justificación y finalidad
 Desarrollo de la práctica 1 de la asignatura Tipología y ciclo de vida de los datos del Máster Universitario en Ciencia de Datos de la Universitat Oberta de Catalunya.
 
 En el momento actual, dentro de la mayor pandemia del siglo, hay una incertidumbre creciente en todos los aspectos financieros, de los que no queda exento el mercado inmobiliario.
@@ -15,7 +15,7 @@ Para completar estos anális y localizar interacciones y correlaciones hemos ext
 
 La finalidad del proyecto es educativa y de investigación, no comercial.
 
-## Datos obtenidos
+### Datos obtenidos
 Creación de un dataset en formato csv con los valores diarios del índice del Euribor y los precios de venta medios de la vivienda/m2 desde 2006 hasta el día actual y de las cotizaciones del Ibex35 desde 2016 hasta hoy, con fines educativos. Se obtienen las cotizaciones con un programa en Python mediante técnicas de webscraping contra el portal inmobiliario www.idealista.com y contra www.infobolsa.com
 
 Idealista es uno de los portales inmobiliarios de referencia en el contexto estatal y probablemente uno de los mayores portales de compra venta en España.
