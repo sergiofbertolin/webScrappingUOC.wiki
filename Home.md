@@ -15,7 +15,7 @@ Para completar estos anális y localizar interacciones y correlaciones hemos ext
 
 La finalidad del proyecto es educativa y de investigación, no comercial.
 
-##Datos obtenidos
+## Datos obtenidos
 Creación de un dataset en formato csv con los valores diarios del índice del Euribor y los precios de venta medios de la vivienda/m2 desde 2006 hasta el día actual y de las cotizaciones del Ibex35 desde 2016 hasta hoy, con fines educativos. Se obtienen las cotizaciones con un programa en Python mediante técnicas de webscraping contra el portal inmobiliario www.idealista.com y contra www.infobolsa.com
 
 Idealista es uno de los portales inmobiliarios de referencia en el contexto estatal y probablemente uno de los mayores portales de compra venta en España.
